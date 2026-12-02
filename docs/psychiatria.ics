@@ -25,10 +25,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:golnopolskikongrespsychiatryczny@wydarzenia-psychiatryczne
-DTSTAMP:20261101T132913Z
-SUMMARY:IV Międzynarodowy Kongres Psychiatryczny
-DTSTART;VALUE=DATE:20260924
-DTEND;VALUE=DATE:20260925
+DTSTAMP:20261202T023931Z
+SUMMARY:[Archiwum]: IV Międzynarodowy Kongres Psychiatryczny
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
 LOCATION:Warszawa
 DESCRIPTION:Warszawa\n\nLink: https://unikonferencje.pl/konferencja/16659-i
  v-ogolnopolski-kongres-psychiatryczny
@@ -38,10 +38,10 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:zebycinnaTRANSMISJA285741309html@wydarzenia-psychiatryczne
-DTSTAMP:20261101T132913Z
+DTSTAMP:20261202T023931Z
 SUMMARY:Psychiatria może być inna
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 LOCATION:Poznań
 DESCRIPTION:Poznań\n\nLink: https://www.termedia.pl/Konferencja-Psychiatria
  -moze-byc-inna-TRANSMISJA\,2857\,41309.html
@@ -50,14 +50,58 @@ URL:https://www.termedia.pl/Konferencja-Psychiatria-moze-byc-inna-TRANSMISJ
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:httpwwwschizofreniaforumpl@wydarzenia-psychiatryczne
+DTSTAMP:20261202T023931Z
+SUMMARY:XXX Schizofrenia Forum
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:
+DESCRIPTION:Link: http://www.schizofreniaforum.pl
+URL:http://www.schizofreniaforum.pl
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:httpsschizofreniaforumpl@wydarzenia-psychiatryczne
+DTSTAMP:20261202T023931Z
+SUMMARY:XXX Schizofrenia Forum
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:
+DESCRIPTION:Link: https://schizofreniaforum.pl
+URL:https://schizofreniaforum.pl
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:httpsschizofreniaforumpl@wydarzenia-psychiatryczne
+DTSTAMP:20261202T023931Z
+SUMMARY:XXX Schizofrenia Forum
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+LOCATION:
+DESCRIPTION:Link: https://schizofreniaforum.pl/
+URL:https://schizofreniaforum.pl/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:belskiespotkaniapsychiatrycznepl@wydarzenia-psychiatryczne
-DTSTAMP:20261101T132913Z
+DTSTAMP:20261202T023931Z
 SUMMARY:Home
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270516
 LOCATION:Lublin
 DESCRIPTION:Lublin\n\nLink: https://lubelskiespotkaniapsychiatryczne.pl/
 URL:https://lubelskiespotkaniapsychiatryczne.pl/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:httpspsychiatrianaswieciepl@wydarzenia-psychiatryczne
+DTSTAMP:20261202T023931Z
+SUMMARY:Psychiatria na świecie 2027
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271121
+LOCATION:Warszawa
+DESCRIPTION:Warszawa\n\nLink: https://psychiatrianaswiecie.pl/
+URL:https://psychiatrianaswiecie.pl/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
